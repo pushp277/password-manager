@@ -19,7 +19,7 @@ import jakarta.annotation.Generated;
  * PasswordRequest
  */
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-28T13:23:23.283258679Z[Etc/UTC]", comments = "Generator version: 7.25.0-SNAPSHOT")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-28T13:35:25.786398666Z[Etc/UTC]", comments = "Generator version: 7.25.0-SNAPSHOT")
 public class PasswordRequest {
 
   private String securityLevel;

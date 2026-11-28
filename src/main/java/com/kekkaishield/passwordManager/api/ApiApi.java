@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Optional;
 import jakarta.annotation.Generated;
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-28T13:23:23.283258679Z[Etc/UTC]", comments = "Generator version: 7.25.0-SNAPSHOT")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-28T13:35:25.786398666Z[Etc/UTC]", comments = "Generator version: 7.25.0-SNAPSHOT")
 @Validated
 @Tag(name = "passwordApi", description = "the passwordApi API")
 public interface ApiApi {
@@ -58,6 +58,9 @@ public interface ApiApi {
         tags = { "passwordApi" },
         responses = {
             @ApiResponse(responseCode = "201", description = "update the password in the database ")
+        },
+        security = {
+            @SecurityRequirement(name = "BearerAuth")
         }
     )
     @RequestMapping(
@@ -86,6 +89,9 @@ public interface ApiApi {
         summary = "getUserPassword ",
         tags = { "passwordApi" },
         responses = {
+        },
+        security = {
+            @SecurityRequirement(name = "BearerAuth")
         }
     )
     @RequestMapping(
