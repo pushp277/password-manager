@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Optional;
 import jakarta.annotation.Generated;
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-28T13:35:25.786398666Z[Etc/UTC]", comments = "Generator version: 7.25.0-SNAPSHOT")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-29T13:38:47.581941841Z[Etc/UTC]", comments = "Generator version: 7.25.0-SNAPSHOT")
 @Validated
 @Tag(name = "passwordApi", description = "the passwordApi API")
 public interface ApiApi {
@@ -43,9 +43,9 @@ public interface ApiApi {
         return Optional.empty();
     }
 
-    String PATH_CREATE_PASSWORD = "/api/v1/password";
+    String PATH_CREATE_PASSWORD = "/api/v1/passwords";
     /**
-     * POST /api/v1/password : add/update password 
+     * POST /api/v1/passwords : add/update password 
      * required to create/update password 
      *
      * @param passwordRequest  (required)
@@ -76,9 +76,9 @@ public interface ApiApi {
     }
 
 
-    String PATH_GET_PASSWORD = "/api/v1/password";
+    String PATH_GET_PASSWORD = "/api/v1/passwords";
     /**
-     * GET /api/v1/password : getUserPassword 
+     * GET /api/v1/passwords : getUserPassword 
      *
      * @param securityLevel  (optional)
      * @param passwordKey  (optional)
