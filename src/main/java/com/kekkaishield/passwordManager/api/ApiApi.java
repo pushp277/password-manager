@@ -6,7 +6,7 @@
 package com.kekkaishield.passwordManager.api;
 
 import org.springframework.lang.Nullable;
-import com.kekkaishield.model.PasswordRequest;
+import com.kekkaishield.passwordManager.model.PasswordRequest;
 import io.swagger.v3.oas.annotations.ExternalDocumentation;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;
@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Optional;
 import jakarta.annotation.Generated;
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-29T13:38:47.581941841Z[Etc/UTC]", comments = "Generator version: 7.25.0-SNAPSHOT")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-30T12:01:09.624439053Z[Etc/UTC]", comments = "Generator version: 7.25.0-SNAPSHOT")
 @Validated
 @Tag(name = "passwordApi", description = "the passwordApi API")
 public interface ApiApi {

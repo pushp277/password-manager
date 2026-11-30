@@ -4,7 +4,7 @@ import java.net.URI;
 import java.util.Objects;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.annotation.JsonCreator;
-import com.kekkaishield.model.GetPasswordResponsePasswordsInner;
+import com.kekkaishield.passwordManager.model.GetPasswordResponsePasswordsInner;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -23,7 +23,7 @@ import jakarta.annotation.Generated;
  * GetPasswordResponse
  */
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-29T13:38:47.581941841Z[Etc/UTC]", comments = "Generator version: 7.25.0-SNAPSHOT")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-11-30T12:01:09.624439053Z[Etc/UTC]", comments = "Generator version: 7.25.0-SNAPSHOT")
 public class GetPasswordResponse {
 
   private List<@Valid GetPasswordResponsePasswordsInner> passwords = new ArrayList<>();
